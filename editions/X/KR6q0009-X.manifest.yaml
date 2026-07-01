@@ -1,0 +1,92 @@
+canonical_identifier: bkk:krp/KR6q0009/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0009/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 嘉泰普燈錄總目錄
+  identifiers:
+    krp: KR6q0009
+    cbeta: X79n1558
+    cbeta_old_id: X79n1558
+    authorityid: CA0001536
+    json_key: X1558
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X79/X79n1558.xml
+    old_id: X79n1558
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0009_000-X.yaml, hash: 'sha256:c34e1007a38692e85efe26068f23e322e3a1762a5d7920df2cae3ff40f62b389'}
+  - {seq: 1, filename: KR6q0009_001-X.yaml, hash: 'sha256:d9d26081d30ee146d32825b2362f7987a20ff1524c2229f75cd2b42e70754d6d'}
+  - {seq: 2, filename: KR6q0009_002-X.yaml, hash: 'sha256:b3cb3de80107ec3b82465cb7777a0dfd33d4bc44bcecbbee4cbbb6e508f7b7ad'}
+  - {seq: 3, filename: KR6q0009_003-X.yaml, hash: 'sha256:6f7c6c5c233de9fc8e3302d1f85e4614c5d072c35296617dc6919a8eebf11afd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0009_000-X.markers.yaml, hash: 'sha256:b321c7e718402290ceef8921dd7636edad848415d29930285be83d510f5598ab'}
+  - {seq: 1, role: markers, filename: assets/KR6q0009_001-X.markers.yaml, hash: 'sha256:6bf0d904e4d7d4b88988c889fd144a109af859751ed32a335c71b65845f23ba6'}
+  - {seq: 2, role: markers, filename: assets/KR6q0009_002-X.markers.yaml, hash: 'sha256:08aaa10ea1c714e4bd730a026869e0f86c2829f581e4fe42cdcff6a67184df44'}
+  - {seq: 3, role: markers, filename: assets/KR6q0009_003-X.markers.yaml, hash: 'sha256:72c15a1d750db9fb429e13a4c44edd5ed0a0337e36999fff5562bbbf96a7a0ab'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0009_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1558-A 雷庵受禪師行業
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0009_X_000-mulu-2
+    span:
+    - front
+    - 637
+    - 637
+  label: No. 1558-B 進聖宋嘉泰普燈錄上皇帝書
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0009_X_000-mulu-3
+    span:
+    - front
+    - 2024
+    - 2024
+  label: 嘉泰普燈錄總目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0009_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 7591
+  label: 普燈錄總目錄卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0009_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 5422
+  label: 嘉泰普燈錄總目錄卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0009_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 3266
+  label: 嘉泰普燈錄總目錄卷下
+  type: juan
+  level: 1
+hash: sha256:f1c16fdb2abcd315588833b25cb263a7d6842f6c24e154be5c347ae76fa806a7
