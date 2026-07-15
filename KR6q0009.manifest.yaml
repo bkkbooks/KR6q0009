@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0009/v1
 canonical_location: https://kanripo.org/bkk/KR6q0009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 嘉泰普燈錄總目錄
   identifiers:
@@ -21,15 +21,15 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0009_000.yaml, hash: 'sha256:c34e1007a38692e85efe26068f23e322e3a1762a5d7920df2cae3ff40f62b389'}
-  - {seq: 1, filename: KR6q0009_001.yaml, hash: 'sha256:d9d26081d30ee146d32825b2362f7987a20ff1524c2229f75cd2b42e70754d6d'}
-  - {seq: 2, filename: KR6q0009_002.yaml, hash: 'sha256:b3cb3de80107ec3b82465cb7777a0dfd33d4bc44bcecbbee4cbbb6e508f7b7ad'}
-  - {seq: 3, filename: KR6q0009_003.yaml, hash: 'sha256:6f7c6c5c233de9fc8e3302d1f85e4614c5d072c35296617dc6919a8eebf11afd'}
+  - {seq: 0, filename: KR6q0009_000.yaml, hash: 'sha256:0661e939cc2e87dba5d98f693ea174078c8c539dbc64f73f7b6bd1fcd20fd122'}
+  - {seq: 1, filename: KR6q0009_001.yaml, hash: 'sha256:67d8d730570ee728e6b472e33f967393816ce0c9be5fc2a71c9a581421e1f7df'}
+  - {seq: 2, filename: KR6q0009_002.yaml, hash: 'sha256:8e01c7f183398c8c5e23a44c43c2724aca93d6b45753fd55bc30da4190042472'}
+  - {seq: 3, filename: KR6q0009_003.yaml, hash: 'sha256:13c62f9dd046c09c60e123f38731690085bf7e0190deb43c484df8a9789482de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0009_000.markers.yaml, hash: 'sha256:faa0cdaf256d41832ee062bab54ebbc43ad3e9307d907a01989fd18db265489a'}
-  - {seq: 1, role: markers, filename: assets/KR6q0009_001.markers.yaml, hash: 'sha256:7c7accde385f8fc93f343b7ce05f7af2a83bdc6f78b9fa9fd246ff2f0ef0404e'}
-  - {seq: 2, role: markers, filename: assets/KR6q0009_002.markers.yaml, hash: 'sha256:62264e925a929ef85fca12224eb8420451cd2cc38027bb07bfca014b5e4620ce'}
-  - {seq: 3, role: markers, filename: assets/KR6q0009_003.markers.yaml, hash: 'sha256:1203e211c36787970327b4bba9b14ae7701988da8437e566ccf02d9047234d86'}
+  - {seq: 0, role: markers, filename: assets/KR6q0009_000.markers.yaml, hash: 'sha256:0dad81ff5c485b0ff29ed8fb04923695b767f0f3a04b06e48ab063a598123605'}
+  - {seq: 1, role: markers, filename: assets/KR6q0009_001.markers.yaml, hash: 'sha256:f7774606b1f77b240b46cb1580d23860157d536cac1e0ac871e44921033c1c93'}
+  - {seq: 2, role: markers, filename: assets/KR6q0009_002.markers.yaml, hash: 'sha256:cc3b5175f631bfc6e98b95ddf506240594f30c052c4b49c9c050fdc3ad83b7b5'}
+  - {seq: 3, role: markers, filename: assets/KR6q0009_003.markers.yaml, hash: 'sha256:a2cbdb896f36fe43c610ee011086b66b31b03a198d156747bec40400aa3ee3f5'}
 table_of_contents:
 - ref:
     seq: 0
@@ -91,4 +91,7 @@ table_of_contents:
   label: 嘉泰普燈錄總目錄卷下
   type: juan
   level: 1
-hash: sha256:cd978408ebf25cc6806b9d2f59c4dea3c8c56fc869c65ac9b5279c5d74dd9c5c
+hash: sha256:5b1fc84cae0bb2159530ff852ba5eb3bcfd20b17415e23b42bce53f25028b899
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
