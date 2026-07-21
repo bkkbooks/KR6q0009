@@ -19,12 +19,12 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0009_000-X.yaml, hash: 'sha256:c34e1007a38692e85efe26068f23e322e3a1762a5d7920df2cae3ff40f62b389'}
+  - {seq: 0, filename: KR6q0009_000-X.yaml, hash: 'sha256:fbd46b0008025c833159ff4ce7acbd049803a23d672592df858a83c52756e984'}
   - {seq: 1, filename: KR6q0009_001-X.yaml, hash: 'sha256:d9d26081d30ee146d32825b2362f7987a20ff1524c2229f75cd2b42e70754d6d'}
   - {seq: 2, filename: KR6q0009_002-X.yaml, hash: 'sha256:b3cb3de80107ec3b82465cb7777a0dfd33d4bc44bcecbbee4cbbb6e508f7b7ad'}
   - {seq: 3, filename: KR6q0009_003-X.yaml, hash: 'sha256:6f7c6c5c233de9fc8e3302d1f85e4614c5d072c35296617dc6919a8eebf11afd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0009_000-X.markers.yaml, hash: 'sha256:b321c7e718402290ceef8921dd7636edad848415d29930285be83d510f5598ab'}
+  - {seq: 0, role: markers, filename: assets/KR6q0009_000-X.markers.yaml, hash: 'sha256:05e1fe41661fcae2ff076ccca638b075c266249d5d1d5ddb5a0cc69eb03450ae'}
   - {seq: 1, role: markers, filename: assets/KR6q0009_001-X.markers.yaml, hash: 'sha256:6bf0d904e4d7d4b88988c889fd144a109af859751ed32a335c71b65845f23ba6'}
   - {seq: 2, role: markers, filename: assets/KR6q0009_002-X.markers.yaml, hash: 'sha256:08aaa10ea1c714e4bd730a026869e0f86c2829f581e4fe42cdcff6a67184df44'}
   - {seq: 3, role: markers, filename: assets/KR6q0009_003-X.markers.yaml, hash: 'sha256:72c15a1d750db9fb429e13a4c44edd5ed0a0337e36999fff5562bbbf96a7a0ab'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0009_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1558-A 雷庵受禪師行業
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0009_X_000-mulu-2
     span:
-    - front
+    - body
     - 637
     - 637
   label: No. 1558-B 進聖宋嘉泰普燈錄上皇帝書
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0009_X_000-mulu-3
     span:
-    - front
+    - body
     - 2024
     - 2024
   label: 嘉泰普燈錄總目
@@ -89,4 +89,4 @@ table_of_contents:
   label: 嘉泰普燈錄總目錄卷下
   type: juan
   level: 1
-hash: sha256:f1c16fdb2abcd315588833b25cb263a7d6842f6c24e154be5c347ae76fa806a7
+hash: sha256:bbd81556a193f85272e3a3441fc3072a4c32eafa3f8bfed6234b5e2cce88945c

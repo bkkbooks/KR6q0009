@@ -21,12 +21,12 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0009_000.yaml, hash: 'sha256:0661e939cc2e87dba5d98f693ea174078c8c539dbc64f73f7b6bd1fcd20fd122'}
+  - {seq: 0, filename: KR6q0009_000.yaml, hash: 'sha256:734d8d9e1417ebb9150d97a3ed0efa92476968bcbdb048115d542f48fed9593b'}
   - {seq: 1, filename: KR6q0009_001.yaml, hash: 'sha256:67d8d730570ee728e6b472e33f967393816ce0c9be5fc2a71c9a581421e1f7df'}
   - {seq: 2, filename: KR6q0009_002.yaml, hash: 'sha256:8e01c7f183398c8c5e23a44c43c2724aca93d6b45753fd55bc30da4190042472'}
   - {seq: 3, filename: KR6q0009_003.yaml, hash: 'sha256:13c62f9dd046c09c60e123f38731690085bf7e0190deb43c484df8a9789482de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0009_000.markers.yaml, hash: 'sha256:0dad81ff5c485b0ff29ed8fb04923695b767f0f3a04b06e48ab063a598123605'}
+  - {seq: 0, role: markers, filename: assets/KR6q0009_000.markers.yaml, hash: 'sha256:ce4d92c4e8eeda81696630e6127d38e9421cc4b8433a36a1b7ea51c6535e77e2'}
   - {seq: 1, role: markers, filename: assets/KR6q0009_001.markers.yaml, hash: 'sha256:f7774606b1f77b240b46cb1580d23860157d536cac1e0ac871e44921033c1c93'}
   - {seq: 2, role: markers, filename: assets/KR6q0009_002.markers.yaml, hash: 'sha256:cc3b5175f631bfc6e98b95ddf506240594f30c052c4b49c9c050fdc3ad83b7b5'}
   - {seq: 3, role: markers, filename: assets/KR6q0009_003.markers.yaml, hash: 'sha256:a2cbdb896f36fe43c610ee011086b66b31b03a198d156747bec40400aa3ee3f5'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0009_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1558-A 雷庵受禪師行業
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0009_X_000-mulu-2
     span:
-    - front
+    - body
     - 637
     - 637
   label: No. 1558-B 進聖宋嘉泰普燈錄上皇帝書
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0009_X_000-mulu-3
     span:
-    - front
+    - body
     - 2024
     - 2024
   label: 嘉泰普燈錄總目
@@ -91,7 +91,7 @@ table_of_contents:
   label: 嘉泰普燈錄總目錄卷下
   type: juan
   level: 1
-hash: sha256:5b1fc84cae0bb2159530ff852ba5eb3bcfd20b17415e23b42bce53f25028b899
+hash: sha256:d95b11e9dc78f51f4ffe3dd6bee8d1127bd9a552626f0327493694d9db77501e
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
